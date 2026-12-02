@@ -1,0 +1,169 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f4f8;
+    color: #263445;
+}
+
+.container {
+    width: 90%;
+    max-width: 750px;
+    margin: 35px auto;
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+header {
+    text-align: center;
+    background: #123b67;
+    color: white;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.welcome {
+    margin: 25px 0;
+    line-height: 1.7;
+}
+
+.welcome h2 {
+    color: #123b67;
+    margin-bottom: 10px;
+}
+
+.language {
+    margin-bottom: 20px;
+}
+
+select {
+    padding: 10px;
+    margin-left: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.chat-box {
+    background: #f7f9fc;
+    border-radius: 12px;
+    padding: 18px;
+}
+
+#chat {
+    min-height: 130px;
+    margin-bottom: 15px;
+}
+
+.bot-message {
+    background: #e4efff;
+    padding: 15px;
+    border-radius: 10px;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.user-message {
+    background: #d9f5e6;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.result {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 18px;
+    margin-top: 15px;
+    line-height: 1.7;
+}
+
+.high {
+    color: #d62828;
+    font-weight: bold;
+}
+
+.medium {
+    color: #c17b00;
+    font-weight: bold;
+}
+
+.low {
+    color: #16834b;
+    font-weight: bold;
+}
+
+textarea {
+    width: 100%;
+    height: 120px;
+    resize: vertical;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #1769aa;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #104b7b;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+footer {
+    text-align: center;
+    margin-top: 25px;
+    color: #777;
+    font-size: 13px;
+}
+
+#loading {
+    margin-top: 12px;
+    color: #1769aa;
+    text-align: center;
+}
+
+@media(max-width: 600px) {
+    .container {
+        width: 95%;
+        margin: 15px auto;
+        padding: 15px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    select {
+        display: block;
+        margin: 10px 0;
+    }
+}

@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CyberSaathi AI</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <div class="logo">🛡️ CyberSaathi AI</div>
+            <p>Your Digital Safety Companion</p>
+        </header>
+
+        <section class="welcome">
+            <h2>Hello! Welcome to CyberSaathi 👋</h2>
+
+            <p>
+                Worried about a suspicious message?
+                Send it to me. I'll help you understand
+                whether it may be a scam.
+            </p>
+        </section>
+
+        <section class="language">
+            <label for="language">Choose your language:</label>
+
+            <select id="language">
+                <option>English</option>
+                <option>Kannada</option>
+                <option>Hindi</option>
+                <option>Marathi</option>
+            </select>
+        </section>
+
+        <section class="chat-box">
+
+            <div id="chat">
+                <div class="bot-message">
+                    Hello! 😊 Paste any suspicious SMS,
+                    WhatsApp message or email here.
+                    I'll help you check it.
+                </div>
+            </div>
+
+            <textarea
+                id="message"
+                placeholder="Paste your suspicious message here..."
+            ></textarea>
+
+            <button id="analyzeBtn" onclick="analyzeMessage()">
+                🔍 Analyse Message
+            </button>
+
+            <p id="loading"></p>
+
+        </section>
+
+        <footer>
+            CyberSaathi AI © 2026 |
+            Stay Alert. Stay Safe.
+        </footer>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
